@@ -1,11 +1,11 @@
 ### The Parts list
 #### Raspberry Pi kit (http://eleparts.co.kr/EPXGJHLM)
-*  Raspberry Pi 3 X1
-* Adapter 2.5A X1
-* Micro SD card 16GB X1
-* Micro SD card Reader X1
-* HDMI Cable 1M X1
-* Eather net Lan cable X1
+*  Raspberry Pi 3 x1
+* Adapter 2.5A x1
+* Micro SD card 16GB x1
+* Micro SD card Reader x1
+* HDMI Cable 1M x1
+* Eather net Lan cable x1
 
 #### LCD Display Box (http://eleparts.co.kr/EPXGR7KV)
 * 7inch LCD Monitor
@@ -29,7 +29,7 @@
 #### Electronic parts
 * MCP3008 ADC (http://www.eleparts.co.kr/EPX3AGWF)
 * Buzzer (http://www.eleparts.co.kr/EPX33HF7)
-* Transistor 2n2222 1X (http://eleparts.co.kr/EPX3BYTU)
+* Transistor 2n2222 x1 (http://eleparts.co.kr/EPX3BYTU)
 * Rotary Potentiometer Registor (http://eleparts.co.kr/EPX33HMN)
 * LDR(CDC) (http://eleparts.co.kr/EPX36MHM)
 * IR Sensor/Receiver (https://www.eleparts.co.kr/EPX33JXV)
