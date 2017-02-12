@@ -1,7 +1,8 @@
+수업 중 MJPG 관련 내용을 다룰때 강사의 안내에 따라 아래 내용을 복사/붙여 넣기 하여 사용하세요.
+
 * 의존 패키지 설치
    * `sudo apt-get update`
    * `sudo apt-get install libjpeg8-dev imagemagick libv4l-dev`
-수업 중 MJPG 관련 내용을 다룰때 강사의 안내에 따라 아래 내용을 복사/붙여 넣기 하여 사용하세요.
 
 * 소스코드 다운로드
   * `wget http://sourceforge.net/code-snapshots/svn/m/mj/mjpg-streamer/code/mjpg-streamer-code-182.zip`
