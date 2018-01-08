@@ -1,22 +1,26 @@
 # 부품 목록(멀티캠퍼스)
 
-* 라즈베리파이3
-마이크로 SD 카드 (16GB)
-USB SD 카드 리더
-전원 어댑터(5V, 2.5A)
-USB2Serial 컨버터
-LED(3.3v) 파랑
-LED(3.3v) 백색
-LED(3.3v) 초록
-OLED(0.96인치-SPI통신방식)
-점퍼케이블 M-M 타입(40pin, 20cm)
-점퍼케이블 F-M 타입
-점퍼케이블 F-F 타입
-택트스위치(12mm)
-초음파센서(SR-04)
-온습도센서(dht11)
-서보모터(sg90)
-조도센서(bh1750)
-브레드보드(Half Size)
-저항 220 5개
-저항 10K 5개
+* 라즈베리파이3 (http://mechasolution.com/shop/goods/goods_view.php?goodsno=329559&category=046001)
+* 마이크로 SD 카드 (16GB)	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=245833&category=066002)
+* USB SD 카드 리더	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=330490&category=132022)
+* 전원 어댑터(5V, 2.5A)	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=329709&category=135004)
+* USB2Serial 컨버터	
+  * (http://www.devicemart.co.kr/1164522)
+  * (http://mechasolution.com/shop/goods/goods_view.php?goodsno=329294&category=136016)
+* OLED(0.96인치-SPI통신방식)	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=9346&category=052009)
+* 택트스위치(12mm)	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=542436&category=060001)
+* 초음파센서(SR-04)	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=119&category=129016)
+* 온습도센서(dht11)	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=540035&category=129003)
+* 서보모터(sg90)	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=71795&category=131006)
+* 조도센서(bh1750)	
+  * (http://www.devicemart.co.kr/1289977)
+  * (http://mechasolution.com/shop/goods/goods_view.php?goodsno=2782&category=)
+* 브레드보드(Half Size)	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=7&category=132026)
+* 점퍼케이블 M-M 타입(40pin, 20cm)	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=515&category=136002)
+* 점퍼케이블 F-M 타입	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=514&category=136002)
+* 점퍼케이블 F-F 타입	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=516&category=136002)
+* LED 빨강	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=65&category=052001)
+* LED 초록	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=66&category=052001)
+* LED 노랑	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=67&category=052001)
+* 저항 220 5개	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=924&category=044016001002)
+* 저항 10K 5개	(http://mechasolution.com/shop/goods/goods_view.php?goodsno=940&category=044016001002)
