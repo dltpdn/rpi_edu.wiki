@@ -16,5 +16,5 @@
 * Aliexpress (https://www.aliexpress.com/)
 
 # 수업에 활용한 부품 구매 링크(Parts List for this course)
-* [삼성전자(Samsung Electronics](https://github.com/dltpdn/rpi_edu/wiki/Parts-List(%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90))
+* [삼성전자(Samsung Electronics)](https://github.com/dltpdn/rpi_edu/wiki/Parts-List(%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90))
 * [멀티캠퍼스(Multicampus)](https://github.com/dltpdn/rpi_edu/wiki/Parts-List(%EB%A9%80%ED%8B%B0%EC%BA%A0%ED%8D%BC%EC%8A%A4))
