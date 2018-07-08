@@ -1,0 +1,20 @@
+# 부품 구입(Buy parts)
+## 국내 메이져 온라인 전자 부품 쇼핑몰(Major On-line parts mall in Korea)
+* 엘레파츠 (http://www.eleparts.co.kr/)
+* IC BanQ (http://www.icbanq.com/)
+* 디바이스 마트 (http://www.devicemart.co.kr/)
+* 메카솔루션 (http://mechasolution.com/)
+* IC 114 (http://www.ic114.com/)
+
+## 소량 및 공동구매(Small On-line mall in Korea)
+* 문돌리노 (http://storefarm.naver.com/mundolino/category/ALL?cp=1)
+* MPU 카페 (http://cafe.naver.com/mpucafe/2776)
+
+## 해외 온라인 부품몰(Global On-line mall)
+* Mouser (https://kr.mouser.com/)
+* Adfruit (https://www.adafruit.com/)
+* Aliexpress (https://www.aliexpress.com/)
+
+# 수업에 활용한 부품 구매 링크(Parts List for this course)
+* [삼성전자(Samsung Electronics](https://github.com/dltpdn/rpi_edu/wiki/Parts-List(%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90))
+* [멀티캠퍼스(Multicampus)](https://github.com/dltpdn/rpi_edu/wiki/Parts-List(%EB%A9%80%ED%8B%B0%EC%BA%A0%ED%8D%BC%EC%8A%A4))
