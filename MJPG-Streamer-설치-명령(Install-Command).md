@@ -1,5 +1,6 @@
 수업 중 MJPG 관련 내용을 다룰때 강사의 안내에 따라 아래 내용을 복사/붙여 넣기 하여 사용하세요.
-Copy and Paste commands below according to instructor.
+
+Copy and Paste the following commands according to your instructor.
 
 * 의존 패키지 설치(Dependency packages)
    * `sudo apt-get update`
