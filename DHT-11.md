@@ -1,12 +1,12 @@
 ## DHT-11 (온습도 센서)
 * [Adafruit DHT-11](https://learn.adafruit.com/dht/overview)
 * [Library Github](https://github.com/adafruit/Adafruit_Python_DHT)
-* Installation
-** pip
+* Pip Installation
 ```
 sudo pip3 install Adatfurit_DHT
 ```
-** build
+    
+* build
 ```
 $ cd ~
 $ git clone https://github.com/adafruit/Adafruit_Python_DHT.git 
