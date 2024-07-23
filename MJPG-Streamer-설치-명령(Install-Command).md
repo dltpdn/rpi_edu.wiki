@@ -4,7 +4,7 @@
 # Installing build tools
 ```
 sudo apt update
-sudo apt-get install cmake libjpeg8-dev
+sudo apt-get install cmake libjpeg9-dev
 ```
 
 # Getting source.
@@ -22,5 +22,5 @@ sudo make install
 # Run
 ```
 export LD_LIBRARY_PATH=.
-./mjpg_streamer -o "output_http.so -w ./www" -i "input_raspicam.so"
+./mjpg_streamer -o "output_http.so -w ./www" -i "input_input_uvc.so"
 ```
