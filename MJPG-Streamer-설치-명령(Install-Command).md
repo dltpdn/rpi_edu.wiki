@@ -22,5 +22,5 @@ sudo make install
 # Run
 ```
 export LD_LIBRARY_PATH=.
-./mjpg_streamer -o "output_http.so -w ./www" -i "input_input_uvc.so"
+./mjpg_streamer -o "output_http.so -w ./www" -i "input_uvc.so"
 ```
